@@ -2,5 +2,5 @@
 ***
  * [Gomathy](https://github.com/GomathyVenkat/411Practicum/wiki/Gomathy-Weekly-Reports)
  * [Mark]()
- * [Yebin]()
+ * [Yebin](https://github.com/GomathyVenkat/411Practicum/wiki/Yebin-Weekly-Report)
  * [Tapas]()
