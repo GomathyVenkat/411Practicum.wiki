@@ -1,4 +1,4 @@
-##Week 1:
+## Week 1:
 * Came up with two ideas for practicum : Fire and heat sensing aid for accident protection and line sensor robot.
 * Discussed it with group members.
 * Looked up git, wiki options
