@@ -1,4 +1,4 @@
-##Week 1:
+## Week 1:
 * Idea 1: Vital monitor with heart shaped LED
 * Idea 2: Controllable christmas lights
 
