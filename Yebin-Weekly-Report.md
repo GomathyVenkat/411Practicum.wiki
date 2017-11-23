@@ -31,3 +31,4 @@
 * Tested RX circuit; each motor pin measures ~180mV and 850uA. 
 
 ## Week 9:
+* Tested two modules communication.
