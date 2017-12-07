@@ -31,4 +31,10 @@
 * Tested RX circuit; each motor pin measures ~180mV and 850uA. 
 
 ## Week 9:
-* Tested two modules communication.
+* Tested two modules' communication.
+* Worked on drafting test plans. 
+
+## Week 10:
+* Troubleshoot the product; both receiver and transmitter circuits require new batteries frequently due to voltage regulator wasting too much power.
+* Prepare for powerpoint presentation. 
+* Organize BOM.
